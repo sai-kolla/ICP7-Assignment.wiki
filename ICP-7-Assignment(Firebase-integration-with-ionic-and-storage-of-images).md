@@ -14,6 +14,8 @@
 
 ****References :**** Source Code.
 
+****Screenshots of output in App and Firebase Database Storage.****
+
 01 User Registration
 
 ![](https://github.com/sai-kolla/ICP7-Assignment/blob/master/Documentation/01%20User%20Registration.png)
@@ -41,3 +43,8 @@
 07 images uploaded by various users
 
 ![](https://github.com/sai-kolla/ICP7-Assignment/blob/master/Documentation/07%20images%20uploaded%20by%20various%20users.png)
+
+08 code run in node cmd
+
+![](https://github.com/sai-kolla/ICP7-Assignment/blob/master/Documentation/08%20Code%20Run%20in%20node%20cmd.png)
+
