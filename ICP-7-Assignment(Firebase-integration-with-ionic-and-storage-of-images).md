@@ -5,6 +5,7 @@
 ****Team ID: 8_2****
 
 ****Wiki Link :**** 
+https://github.com/Harish-Chandra95/icp-7/wiki/Icp-7
 
 ****Sai Nagarjuna Kolla****
 
